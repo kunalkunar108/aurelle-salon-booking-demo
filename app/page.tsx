@@ -59,7 +59,7 @@ export default function Home() {
       <div className="demo-banner">PORTFOLIO CONCEPT · SAMPLE SERVICES, PRICES & TEAM · NO REAL BOOKINGS ARE CREATED</div>
       <header className="topbar">
         <a className="wordmark" href="#" aria-label="Aurelle home">AURELLE<span>STUDIO</span></a>
-        <nav><a href="/about">Our Story</a><a href="/services">Treatments</a><a href="/artists">Artists</a><a href="/gallery">Gallery</a><a href="/faq">FAQs</a></nav>
+        <nav><a href="/about">Our Story</a><a href="/services">Treatments</a><a href="/artists">Artists</a><a href="/gallery">Gallery</a><a href="/faq">FAQs</a><a href="/contact">Contact</a></nav>
         <a className="header-link" href="/booking">BOOK A VISIT <span>↗</span></a>
       </header>
 
