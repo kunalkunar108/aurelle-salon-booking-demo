@@ -59,8 +59,8 @@ export default function Home() {
       <div className="demo-banner">PORTFOLIO CONCEPT · SAMPLE SERVICES, PRICES & TEAM · NO REAL BOOKINGS ARE CREATED</div>
       <header className="topbar">
         <a className="wordmark" href="#" aria-label="Aurelle home">AURELLE<span>STUDIO</span></a>
-        <nav><a href="#experience">Our approach</a><a href="#services">Treatments</a><a href="#team">Artists</a><a href="#visit">Your visit</a><a href="#faq">FAQs</a></nav>
-        <a className="header-link" href="#booking">BOOK A VISIT <span>↗</span></a>
+        <nav><a href="/about">Our Story</a><a href="/services">Treatments</a><a href="/artists">Artists</a><a href="/gallery">Gallery</a><a href="/faq">FAQs</a></nav>
+        <a className="header-link" href="/booking">BOOK A VISIT <span>↗</span></a>
       </header>
 
       <section className="hero">
@@ -69,7 +69,7 @@ export default function Home() {
           <p className="eyebrow">A MOMENT, JUST FOR YOU</p>
           <h1>Beauty in<br /><em>your own</em> time.</h1>
           <p className="hero-description">Thoughtful treatments. Considered details. A little space to feel like yourself again.</p>
-          <a className="dark-button" href="#booking">EXPLORE APPOINTMENTS <span>↗</span></a>
+          <a className="dark-button" href="/booking">EXPLORE APPOINTMENTS <span>↗</span></a>
           <div className="hero-note"><span className="note-line" /> THE AURELLE EXPERIENCE</div>
         </div>
         <div className="hero-index">01 — 03</div>
@@ -121,7 +121,7 @@ export default function Home() {
       </section>
 
       <section className="visit-section" id="visit">
-        <div className="visit-copy"><p className="eyebrow">A LITTLE PREVIEW</p><h2>From hello<br />to <em>see you soon.</em></h2><p>We believe the details between choosing a service and leaving the studio matter just as much as the treatment itself.</p><a className="text-link" href="#booking">PLAN A SAMPLE VISIT ↗</a></div>
+        <div className="visit-copy"><p className="eyebrow">A LITTLE PREVIEW</p><h2>From hello<br />to <em>see you soon.</em></h2><p>We believe the details between choosing a service and leaving the studio matter just as much as the treatment itself.</p><a className="text-link" href="/booking">PLAN A SAMPLE VISIT ↗</a></div>
         <div className="visit-steps">
           <article><span>01</span><div><h3>Choose your treatment</h3><p>Browse the menu and select the service that suits what you have in mind.</p></div></article>
           <article><span>02</span><div><h3>Find a time</h3><p>Pick a preferred date, sample time slot and artist for this demo booking.</p></div></article>
@@ -187,7 +187,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="contact-strip"><div><p className="eyebrow">MAKE SPACE FOR YOURSELF</p><h2>Your next chapter<br /><em>starts with a visit.</em></h2></div><a className="dark-button" href="#booking">EXPLORE THE BOOKING DEMO <span>↗</span></a></section>
+      <section className="contact-strip"><div><p className="eyebrow">MAKE SPACE FOR YOURSELF</p><h2>Your next chapter<br /><em>starts with a visit.</em></h2></div><a className="dark-button" href="/booking">EXPLORE THE BOOKING DEMO <span>↗</span></a></section>
 
       <footer className="site-footer"><div className="footer-main"><a className="wordmark footer-mark" href="#">AURELLE<span>STUDIO</span></a><p>Make a little space for yourself.</p><a className="footer-book" href="#booking">BOOK A SAMPLE VISIT ↗</a></div><div className="footer-bottom"><span>FICTIONAL SALON CONCEPT · PORTFOLIO DEMO</span><span>NO REAL BOOKINGS · NO DATA STORAGE</span><a href="#experience">BACK TO TOP ↑</a></div></footer>
     </main>
