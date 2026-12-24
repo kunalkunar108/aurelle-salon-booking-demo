@@ -1,24 +1,40 @@
-# AURELLE — Salon Booking Demo
+# AURELLE — Salon & Beauty Studio Website Demo
 
-A premium salon website with an interactive, front-end-only appointment flow.
+A premium, multi-section salon website concept with a front-end-only appointment booking simulation.
 
-## Included
+## Website sections
 
-- Service selection with sample pricing and durations
-- Stylist preference selection
-- Date picker and illustrative time slots
+- Editorial homepage and salon introduction
+- Studio philosophy and service approach
+- Detailed hair, skin and nail treatment menu
+- Sample service descriptions, inclusions, durations and prices
+- Fictional stylist profiles and specialties
+- Visit journey / how the booking flow works
+- Editorial gallery
+- Interactive three-step booking experience
+- FAQs explaining demo behavior and limitations
+- Demo disclosures and expanded footer
+
+## Booking demonstration
+
+- Service selection
+- Stylist preference
+- Date selection (illustrative date range)
+- Sample time slots
 - Customer details form
-- Sample booking confirmation and reference
+- Sample confirmation and generated reference
 
-## Demo limitations
+## Important demo limitations
 
-This is a demonstration only. It has no database, backend, authentication, payment processing, email/SMS notifications, or real-time availability. Booking details remain in client-side React state and are not persisted.
+AURELLE is a fictional portfolio concept. Service names, descriptions, prices, durations, team profiles and imagery are illustrative and must be replaced with approved client information before a real launch.
 
-## Run
+This project has no database, backend, authentication, payment processing, email/SMS notifications, live calendar or real-time availability. Booking details remain in client-side React state and are not persisted. The confirmation does not create a real appointment.
+
+## Run locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-Built with Next.js, React, and TypeScript.
+Built with Next.js, React and TypeScript.
