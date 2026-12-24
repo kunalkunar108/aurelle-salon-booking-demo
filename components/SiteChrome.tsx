@@ -8,7 +8,7 @@ export function SiteHeader() {
     <header className="topbar">
       <Link className="wordmark" href="/">AURELLE<span>STUDIO</span></Link>
       <nav>
-        <Link href="/about">Our Story</Link><Link href="/services">Treatments</Link><Link href="/artists">Artists</Link><Link href="/gallery">Gallery</Link><Link href="/faq">FAQs</Link>
+        <Link href="/about">Our Story</Link><Link href="/services">Treatments</Link><Link href="/artists">Artists</Link><Link href="/gallery">Gallery</Link><Link href="/faq">FAQs</Link><Link href="/contact">Contact</Link>
       </nav>
       <Link className="header-link" href="/booking">BOOK A VISIT <span>↗</span></Link>
     </header>
