@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { SiteHeader, SiteFooter, PageIntro } from "../components/SiteChrome";
+import { SiteHeader, SiteFooter, PageIntro } from "../../components/SiteChrome";
 
 const groups = [
  {name:"Hair",intro:"A fresh shape, a new tone or a polished finish.",items:[["Signature Haircut","60 min","₹1,200"],["The Atelier Blowout","45 min","₹900"],["Custom Hair Colour","120 min","₹3,500"]]},
