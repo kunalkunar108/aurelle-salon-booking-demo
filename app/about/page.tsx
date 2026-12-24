@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { SiteHeader, SiteFooter, PageIntro } from "../components/SiteChrome";
+import { SiteHeader, SiteFooter, PageIntro } from "../../components/SiteChrome";
 
 export default function Page() {
   return <main><SiteHeader /><PageIntro eyebrow="AURELLE STUDIO" title="A little more" italic="about us." description="A fictional salon concept built to demonstrate a refined, modern digital experience." />
