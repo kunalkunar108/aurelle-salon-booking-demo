@@ -101,7 +101,7 @@ export default function Home() {
         <div className="booking-aside">
           <p className="eyebrow">YOUR TIME STARTS HERE</p>
           <h2>Make room<br />for <em>yourself.</em></h2>
-          <p className="aside-copy">A few thoughtful choices are all it takes. Select your treatment and we'll take you through the rest.</p>
+          <p className="aside-copy">A few thoughtful choices are all it takes. Select your treatment and we&apos;ll take you through the rest.</p>
           <div className="aside-detail"><span>01</span><div><strong>Made around you</strong><small>Choose the service that feels right.</small></div></div>
           <div className="aside-detail"><span>02</span><div><strong>Your time, your way</strong><small>Pick a date and a time that works.</small></div></div>
           <div className="aside-detail"><span>03</span><div><strong>All set</strong><small>Review your details before confirming.</small></div></div>
@@ -130,14 +130,14 @@ export default function Home() {
           ) : (
             <>
               {step === 1 && <div className="step-content">
-                <p className="eyebrow">FIRST, THE IMPORTANT PART</p><h2>Choose your <em>treatment.</em></h2><p className="step-subtitle">Select the experience you'd like to make time for.</p>
+                <p className="eyebrow">FIRST, THE IMPORTANT PART</p><h2>Choose your <em>treatment.</em></h2><p className="step-subtitle">Select the experience you&apos;d like to make time for.</p>
                 {grouped.map((group) => <div className="service-group" key={group.category}><p className="group-label">{group.category}</p>{group.items.map((item) => <button className={"service-option " + (serviceId === item.id ? "selected" : "")} key={item.id} onClick={() => setServiceId(item.id)}><span className="radio-dot" /><span className="service-info"><strong>{item.name}</strong><small>{item.description} · {item.duration} min</small></span><strong className="service-price">{money(item.price)}</strong></button>)}</div>)}
                 <div className="field-block"><label htmlFor="stylist">PREFERRED ARTIST</label><select id="stylist" value={stylistId} onChange={(e) => setStylistId(e.target.value)}>{stylists.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}</select></div>
                 <button className="dark-button full-button" onClick={() => setStep(2)}>CONTINUE TO DATE & TIME <span>→</span></button>
               </div>}
 
               {step === 2 && <div className="step-content">
-                <p className="eyebrow">LET'S FIND YOUR MOMENT</p><h2>Choose your <em>time.</em></h2><p className="step-subtitle">Select a date and one of our sample appointment times.</p>
+                <p className="eyebrow">LET&apos;S FIND YOUR MOMENT</p><h2>Choose your <em>time.</em></h2><p className="step-subtitle">Select a date and one of our sample appointment times.</p>
                 <div className="field-block"><label htmlFor="date">PREFERRED DATE</label><input id="date" type="date" value={date} min={minDate} max={maxDate} onChange={(e) => setDate(e.target.value)} /></div>
                 <div className="field-block"><label>AVAILABLE TIMES · SAMPLE SLOTS</label><div className="time-grid">{times.map((t, i) => <button key={t} className={"time-option " + (time === t ? "selected" : "") + (i === 3 || i === 7 ? " unavailable" : "")} disabled={i === 3 || i === 7} onClick={() => setTime(t)}>{t}</button>)}</div><small className="field-hint">Unavailable slots are illustrative only, not live availability.</small></div>
                 <div className="step-actions"><button className="text-button" onClick={() => setStep(1)}>← BACK</button><button className="dark-button" onClick={() => setStep(3)}>CONTINUE <span>→</span></button></div>

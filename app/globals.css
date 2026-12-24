@@ -63,7 +63,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .intro > p:last-child { max-width: 510px; margin: 27px auto 0; color: var(--muted); line-height: 2; font-size: 12px; }
 
 .services-section { padding: 112px 10% 118px; }
-.section-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 42px; }
+.section-heading { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 42px; }
 .section-heading h2 { font-size: 57px; letter-spacing: -1.8px; }
 .section-heading > p { font-size: 11px; color: var(--muted); line-height: 1.9; margin: 0 0 6px; }
 .service-preview { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
