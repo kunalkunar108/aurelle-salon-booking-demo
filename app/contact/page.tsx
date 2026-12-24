@@ -1,0 +1,3 @@
+import Link from "next/link";
+import { SiteHeader, SiteFooter, PageIntro } from "../components/SiteChrome";
+export default function Page(){return <main><SiteHeader/><PageIntro eyebrow="GET IN TOUCH" title="Start a" italic="conversation." description="This contact page is a layout demonstration. No real salon contact details are available for this fictional concept."/><section className="editorial-band contact-page"><p className="eyebrow">YOUR SALON, YOUR STORY</p><h2>Ready to shape a website<br/><em>around your business?</em></h2><p>Replace this sample content with the salon's verified phone, email, address, opening hours and social links before launch.</p><Link className="dark-button" href="/booking">TRY THE BOOKING DEMO ↗</Link></section><SiteFooter/></main>}
